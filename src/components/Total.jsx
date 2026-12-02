@@ -1,5 +1,5 @@
 // src/pages/Total.jsx
-import { useNavigate, useParams } from 'react'
+import { useNavigate, useParams } from 'react-router-dom'
 import { supabase } from '../supabaseClient'
 import { useEffect, useState } from 'react'
 
@@ -79,12 +79,12 @@ const Total = () => {
         </h1>
 
         {/* Result Display */}
-        <div className="flex flex-col items-center justify-center my-auto py-4">
+        <div className="flex flex-col items-center justify-center my-auto py-6">
           <h2 className="font-semibold text-lg sm:text-xl md:text-2xl text-center text-gray-700 dark:text-gray-200">
             Your result:
           </h2>
-          <p className="font-extrabold text-3xl sm:text-5xl md:text-6xl text-center pt-3 tracking-tight">
-            {result ? `${result.score} / ${result.total_questions}` : 'Loading...'}
+          <p className="font-extrabold text-2xl sm:text-5xl md:text-6xl text-center pt-3 tracking-tight">
+            {result ? `${result.score} / ${result.total_questions}` : ' ...'}
           </p>
         </div>
 
