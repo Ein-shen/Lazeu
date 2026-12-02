@@ -177,12 +177,12 @@ const Decks = () => {
         <div className="flex h-screen w-full min-w-0 flex-col items-center overflow-hidden">
             <div className="flex h-full min-h-0 w-full max-w-5xl flex-col px-4 pt-6 pb-6 sm:px-6 md:px-10 md:pt-10">
 
-                <h1 className="mb-5 shrink-0 text-lg font-bold text-light-theme md:mb-6">
+                <h1 className="mb-5 shrink-0 text-lg font-bold text-light-theme md:mb-6 animate-fade-in animation-delay-100">
                     Your Decks
                 </h1>
 
                 <button
-                    className="card-hover-theme card-theme mb-5 flex w-fit shrink-0 flex-row items-center gap-2 rounded-md px-5 py-2 text-xs font-bold text-light-theme md:mb-6 md:px-6"
+                    className="card-hover-theme card-theme mb-5 animate-fade-in animation-delay-100 flex w-fit shrink-0 flex-row items-center gap-2 rounded-md px-5 py-2 text-xs font-bold text-light-theme md:mb-6 md:px-6"
                     onClick={() => setShowCreateDeck(true)}
                 >
                     <img
@@ -196,7 +196,7 @@ const Decks = () => {
 
                 <div
                     ref={scrollRef}
-                    className="flex min-h-0 w-full flex-1 flex-col items-center gap-3 overflow-y-auto pb-6 md:flex-row md:flex-wrap md:items-start md:justify-start md:gap-4"
+                    className="flex min-h-0 w-full flex-1 animate-fade-in animation-delay-200 flex-col items-center gap-3 overflow-y-auto pb-6 md:flex-row md:flex-wrap md:items-start md:justify-start md:gap-4"
                     style={{ alignContent: 'flex-start' }}
                 >
                     {decks.map((deck) =>
