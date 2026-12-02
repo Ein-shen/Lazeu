@@ -77,7 +77,7 @@ const Profile = ({ user }) => {
   if (!user || !profile) return null
 
   return (
-    <div className="card-theme box-border flex h-[40%] w-full flex-col items-center justify-start">
+    <div className="card-theme box-border flex h-[40%] w-full flex-col items-center justify-start animate-fade-in animation-delay-100">
       <ProfileCard
         user={user}
         profile={profile}
