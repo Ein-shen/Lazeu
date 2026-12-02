@@ -40,7 +40,7 @@ const Dashboard = ({ session }) => {
   }
 
   return (
-     <div className="h-screen div-theme overflow-hidden pt-20">
+     <div className="h-screen div-theme overflow-hidden pt-20 animate-fade-in animation-delay-100">
         <Navbar />
         <Sidebar />
 
