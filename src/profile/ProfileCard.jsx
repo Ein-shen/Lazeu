@@ -235,7 +235,7 @@ const ProfileCard = ({
         </div>
 
       {/* Public and private tabs */}
-      <div className="flex h-10 w-full flex-row items-center justify-center gap-4 pr-1">
+      <div className="flex h-10 w-full flex-row items-center justify-center gap-4 pr-1 ">
         <button
           className={`flex h-10 flex-row items-center gap-1 border-b-2 px-2 py-2 font-bold ${
             visibility === 'public'
