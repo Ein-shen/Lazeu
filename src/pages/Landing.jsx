@@ -54,7 +54,7 @@ export default function Landing() {
 
         <div className="relative">
           {/* NAV */}
-          <div className="bg-black/30 backdrop-blur-[2px]">
+          <div className="bg-black/30 backdrop-blur-[2px] animate-fade-in animation-delay-100">
             <nav className="max-w-6xl mx-auto flex items-center justify-between px-4 sm:px-8 py-3">
               <div className="flex items-center font-bold text-xl sm:text-2xl text-white">
                 <span>L</span>
@@ -72,7 +72,7 @@ export default function Landing() {
           </div>
 
           {/* HERO */}
-          <div className="max-w-6xl mx-auto px-4 sm:px-6 pt-8 sm:pt-12 pb-16 md:pb-28 grid md:grid-cols-2 gap-8 md:gap-10 items-center">
+          <div className="animate-fade-in animation-delay-200 max-w-6xl mx-auto px-4 sm:px-6 pt-8 sm:pt-12 pb-16 md:pb-28 grid md:grid-cols-2 gap-8 md:gap-10 items-center">
             <div className="text-left">
               <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-3 sm:mb-4 leading-tight">
                 Turn your notes into decks.<br className="hidden sm:inline" /> Turn decks into study sessions.
@@ -89,7 +89,7 @@ export default function Landing() {
 
             <div
               id="signup"
-              className="card-theme rounded-xl p-5 sm:p-6 w-full max-w-md mx-auto scroll-mt-6 shadow-xl"
+              className="card-theme animate-fade-in animation-delay-200 rounded-xl p-5 sm:p-6 w-full max-w-md mx-auto scroll-mt-6 shadow-xl"
             >
               <h2 className="text-base sm:text-lg font-bold mb-4 text-center">Create your account</h2>
               <SignupForm />
