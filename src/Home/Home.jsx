@@ -10,7 +10,7 @@ const Home = () => {
       <div className="mx-auto flex w-full flex-col px-4 py-6 sm:px-6 sm:py-8 lg:px-8">
 
         {/* Greeting */}
-        <section className="mb-8 flex w-full justify-center text-center">
+        <section className="mb-8 flex w-full justify-center text-center animate-fade-in animation-delay-100">
           <h1 className="flex flex-wrap items-center justify-center gap-2 text-2xl font-bold tracking-tight text-gray-500 sm:text-3xl md:text-4xl">
             <Greetings />
 
@@ -25,13 +25,13 @@ const Home = () => {
         </section>
 
         {/* Stats */}
-        <section className="mb-6 w-full min-w-0 sm:mb-8">
+        <section className="mb-6 w-full min-w-0 sm:mb-8 animate-fade-in animation-delay-200">
           <Stats />
         </section>
 
         {/* Banner and Study Chat */}
      
-          <section className="w-full min-w-0">
+          <section className="w-full min-w-0 animate-fade-in animation-delay-200">
             <div className="w-full min-w-0 rounded-3xl border border-white/40 bg-div-theme p-3 text-dark-theme shadow-[0_8px_30px_rgba(58,68,81,0.10)] sm:p-5">
 
               <div className="grid w-full min-w-0 grid-cols-1 items-stretch gap-4 lg:grid-cols-2 lg:gap-5">
