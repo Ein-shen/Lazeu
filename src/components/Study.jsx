@@ -1,5 +1,5 @@
 // src/pages/Study.jsx
-import { useNavigate, useParams } from 'react'
+import { useNavigate, useParams } from 'react-router-dom'
 import { useEffect, useState } from 'react'
 import { X } from 'lucide-react'
 import { supabase } from '../supabaseClient'
@@ -142,7 +142,7 @@ const Study = () => {
   }
 
   return (
-    <div className="min-h-screen w-full div-theme flex flex-col items-center justify-start gap-4 sm:gap-6 pt-4 sm:pt-8 pb-8 px-4 sm:px-6">
+    <div className=" animation-delay-100 animation-fade-in min-h-screen w-full div-theme flex flex-col items-center justify-start gap-4 sm:gap-6 pt-4 sm:pt-8 pb-8 px-4 sm:px-6">
 
       {/* Header */}
       <div className="rounded-md card-theme w-full max-w-3xl flex items-center justify-between gap-2 sm:gap-4 px-4 sm:px-6 py-3 sm:py-4 shadow-sm">
