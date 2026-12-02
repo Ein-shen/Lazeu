@@ -88,7 +88,7 @@ const Cards = () => {
   return (
     <>
       {/* Header */}
-      <div className="mx-auto w-full max-w-3xl px-3 py-5 sm:px-4 sm:py-8">
+      <div className="mx-auto w-full max-w-3xl px-3 py-5 sm:px-4 sm:py-8 animate-fade-in animation-delay-100">
         {/* back | centered title | spacer */}
         <div className="grid grid-cols-[2.5rem_1fr_2.5rem] items-center">
           <div className="flex items-center">
@@ -131,7 +131,7 @@ const Cards = () => {
         </div>
       </div>
 
-      <div>
+      <div className='animate-fade-in animation-delay-200'>
         <QandA
           deckId={deckId}
           showForm={showForm}
