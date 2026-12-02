@@ -1,6 +1,6 @@
 // src/pages/Stalk.jsx
 import { useEffect, useState } from 'react'
-import { useParams } from 'react'
+import { useParams } from 'react-router-dom'
 import { supabase } from '../supabaseClient'
 import ProfileCard from '../profile/ProfileCard'
 
