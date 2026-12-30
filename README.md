@@ -2,7 +2,7 @@
 
 **A study companion where quizzing and hanging out with friends aren't two separate apps.**
 
-#### Video Demo: <https://youtu.be/P7BvGZUm41U>
+
 
 ![Landing Page](images/Landing.png)
 
@@ -25,32 +25,32 @@ Honestly it came down to wanting a real relational database I could write SQL ag
 ### Dashboard
 Where you land after logging in — decks, friends, and quick access to studying, all in one spot.
 
-![Dashboard](images/Dashboard.png)
+![Dashboard]
 
 ### Decks & Cards
 Make a deck, then start adding multiple-choice questions to it.
 
-![Decks](images/Decks.png)
-![Card](images/Card.png)
+![Decks]
+![Card]
 
 ### Quiz & Results
 Go through the deck question by question, see your score at the end.
 
-![Quiz](images/Quiz.png)
-![Result](images/Result.png)
+![Quiz]
+![Result]
 
 ### Friends & Messaging
 Send a friend request, then chat once it's accepted.
 
-![Friends](images/Friends.png)
-![Message](images/Message.png)
-![Chat](images/Chat.png)
+![Friends]
+![Message]
+![Chat]
 
 ### Profile & Search
 Check out your profile, or find other users and public decks.
 
-![Profile](images/Profile.png)
-![Search](images/Search.png)
+![Profile]
+![Search]
 
 ---
 
